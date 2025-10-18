@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ashion Store – Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      overflow-x: hidden;
+    }
+    .hero-section {
+      background: url("https://images.unsplash.com/photo-1561715276-a2d087060f1d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHNob3BwaW5nfGVufDB8fDB8fHww") no-repeat center center/cover;
+      color: white;
+      padding: 120px 0;
+      text-align: center;
+    }
+    .product-card {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .product-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .ribbon {
+      position: absolute;
+      top: 10px;
+      left: -10px;
+      background-color: red;
+      color: white;
+      padding: 5px 15px;
+      font-size: 0.75rem;
+      font-weight: bold;
+      transform: rotate(-45deg);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .ribbon.sale {
+      background-color: orange;
+    }
+    .footer {
+      background-color: #222;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+    a.nav-link:hover {
+      color: white;
+    }
+    @media (max-width: 576px) {
+      .product-card img {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-primary shadow-sm sticky">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-white" href="index.html">Ashion</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="women.html">Women</a></li>
+        <li class="nav-item"><a class="nav-link" href="MEN.html">Men</a></li>
+        <li class="nav-item"><a class="nav-link" href="KID.html">Kids</a></li>
+        <li class="nav-item"><a class="nav-link" href="accss.html">Accessories</a></li>
+        <li class="nav-item"><a class="nav-link" href="BLOG.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact us.html">Contact Us</a></li>
+      </ul>
+      <a href="login.html" class="btn btn-outline-dark btn-sm">Login</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO BANNER -->
+<section class="hero-section">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Upgrade Your Style</h1>
+    <p class="lead">Shop the trendiest fashion collections for all seasons.</p>
+    <a href="#" class="btn btn-light btn-lg mt-3">Explore Now</a>
+  </div>
+</section>
+
+<!-- PRODUCT SECTION -->
+<div class="container my-5">
+  <h4 class="text-center mb-4">WOMEN CATEGORY</h4>
+  <div class="row g-4">
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon">NEW</span>
+        <img src="image/ALL black.jpg">
+        <div class="p-2">
+          <h6>ALL BLACK</h6>
+          <p class="text-muted">$59.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon sale">SALE</span>
+        <img src="image/all orange.jpg" >
+        <div class="p-2">
+          <h6>ALL ORANGE</h6>
+          <p class="text-muted">$64.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon">NEW</span>
+        <img src="image/blue coord.jpg">
+        <div class="p-2">
+          <h6>BLUE COORD</h6>
+          <p class="text-muted">$70.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+       <span class="ribbon sale">SALE</span>
+        <img src="image/classy pink.jpg">
+        <div class="p-2">
+          <h6>CLASSY PINK</h6>
+          <p class="text-muted">$58.00</p>
+          <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon">NEW</span>
+        <img src="image/CLASSY.jpg">
+        <div class="p-2">
+          <h6>CLASSY</h6>
+          <p class="text-muted">$80.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon sale">SALE</span>
+        <img src="image/Coord Set.jpg" >
+        <div class="p-2">
+          <h6>COORS SET</h6>
+          <p class="text-muted">$67.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon">NEW</span>
+        <img src="image/hit grey.jpg">
+        <div class="p-2">
+          <h6>HIT GREY</h6>
+          <p class="text-muted">$70.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+       <span class="ribbon sale">SALE</span>
+        <img src="image/Wardrobe Ideas.jpg">
+        <div class="p-2">
+          <h6>WARDROBE IDEAS</h6>
+          <p class="text-muted">$58.00</p>
+          <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon">NEW</span>
+        <img src="image/sexy blown.jpg">
+        <div class="p-2">
+          <h6>SEXY BLOWN</h6>
+          <p class="text-muted">$150.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon sale">SALE</span>
+        <img src="image/Spooktacular Halloween.jpg" >
+        <div class="p-2">
+          <h6>SPOOKTACULAR</h6>
+          <p class="text-muted">$64.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon">NEW</span>
+        <img src="image/Stylish & Smart.jpg">
+        <div class="p-2">
+          <h6>STYLISH & SMART</h6>
+          <p class="text-muted">$120.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+       <span class="ribbon sale">SALE</span>
+        <img src="image/Summer Basic Outfits.jpg">
+        <div class="p-2">
+          <h6>SUMMER BASIC OUTFIT</h6>
+          <p class="text-muted">$90.00</p>
+          <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon">NEW</span>
+        <img src="image/hot white.jpg">
+        <div class="p-2">
+          <h6>HOT WHITE</h6>
+          <p class="text-muted">$159.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon sale">SALE</span>
+        <img src="image/neat coord.jpg" >
+        <div class="p-2">
+          <h6>NEAT COOORD</h6>
+          <p class="text-muted">$164.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+        <span class="ribbon">NEW</span>
+        <img src="image/neat white.jpg">
+        <div class="p-2">
+          <h6>NEAT WHITE</h6>
+          <p class="text-muted">$170.00</p>
+           <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-6 col-md-4 col-lg-3">
+      <div class="product-card">
+       <span class="ribbon sale">SALE</span>
+        <img src="image/open outfit.jpg">
+        <div class="p-2">
+          <h6>OPEN OUTFIT</h6>
+          <p class="text-muted">$200.00</p>
+          <button class="btn btn-dark">ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+   
+
+<!-- FOOTER -->
+<footer class="footer bg-primary">
+  <p>&copy; 2025 Ashion Store. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
